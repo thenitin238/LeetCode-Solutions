@@ -13,4 +13,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/thenitin238/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Array
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/thenitin238/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/thenitin238/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
