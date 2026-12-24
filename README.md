@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0704-binary-search](https://github.com/thenitin238/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [1992-find-all-groups-of-farmland](https://github.com/thenitin238/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/thenitin238/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/thenitin238/LeetCode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -102,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/thenitin238/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/thenitin238/LeetCode-Solutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
